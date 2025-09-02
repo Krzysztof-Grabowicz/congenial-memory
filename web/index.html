@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krzysztof Grabowicz – Solution Architect</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+    header, footer { background: #0078D7; color: white; text-align: center; padding: 20px; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #0078D7; }
+    .hero { background: #e6f0ff; text-align: center; padding: 60px 20px; }
+    .hero h1 { font-size: 2.5em; margin-bottom: 10px; }
+    .hero p { font-size: 1.2em; }
+    .cta-button { background: #0078D7; color: white; padding: 10px 20px; border: none; margin-top: 20px; cursor: pointer; font-size: 1em; }
+    form input, form textarea { width: 100%; padding: 10px; margin-top: 5px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; }
+    form button { background: #0078D7; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+    .lang-switch { position: absolute; top: 20px; right: 20px; }
+    .lang-switch button { margin-left: 5px; padding: 5px 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <button onclick="setLanguage('pl')">PL</button>
+  <button onclick="setLanguage('en')">EN</button>
+</div>
+
+<header>
+  <h1 id="name">Krzysztof Grabowicz</h1>
+  <nav>
+    <a href="#about" id="nav-about">O mnie</a>
+    <a href="#services" id="nav-services">Usługi</a>
+    <a href="#contact" id="nav-contact">Kontakt</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1 id="hero-title">Projektuję przyszłość Twojego biznesu</h1>
+  <p id="hero-subtitle">Innowacyjne systemy IT, które rosną razem z Twoimi potrzebami.</p>
+  <button class="cta-button" id="cta-button">Umów konsultację</button>
+</section>
+
+<section id="about">
+  <h2 id="about-title">O mnie</h2>
+  <p id="about-text">Jestem Solution Architectem, który projektuje, przegląda i optymalizuje nowoczesne systemy informatyczne z naciskiem na wydajność i skalowalność. Specjalizuję się w cyfrowej transformacji, która dostosowuje Twoje systemy do wyzwań dynamicznie zmieniającego się świata biznesu. Z przyjemnością poprowadzę Twój zespół do sukcesu.</p>
+</section>
+
+<section id="services">
+  <h2 id="services-title">Usługi</h2>
+  <ul id="services-list">
+    <li>Konsulting IT</li>
+    <li>Rozwój aplikacji</li>
+    <li>Rozwój aplikacji w chmurze</li>
+    <li>Rozwój oprogramowania w technologii SaaS</li>
+    <li>Testowanie oprogramowania</li>
+    <li>Tworzenie oprogramowania niestandardowego</li>
+    <li>Zarządzanie informacją</li>
+    <li>Zarządzanie treścią przedsiębiorstwa (ECM)</li>
+    <li>Bezpieczeństwo informacji</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2 id="contact-title">Kontakt</h2>
+  <form action="#" method="POST">
+    <label for="name-input" id="label-name">Imię i nazwisko:</label>
+    <input type="text" id="name-input" name="name" required>
+
+    <label for="email-input" id="label-email">Adres e-mail:</label>
+    <input type="email" id="email-input" name="email" required>
+
+    <label for="message-input" id="label-message">Wiadomość:</label>
+    <textarea id="message-input" name="message" rows="6" required></textarea>
+
+    <button type="submit" id="submit-button">Wyślij wiadomość</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Krzysztof Grabowicz | Polityka prywatności | Cookies</p>
+</footer>
+
+<script>
+  const translations = {
+    en: {
+      'nav-about': 'About',
+      'nav-services': 'Services',
+      'nav-contact': 'Contact',
+      'hero-title': 'I design the future of your business',
+      'hero-subtitle': 'Innovative IT systems that grow with your needs.',
+      'cta-button': 'Schedule a consultation',
+      'about-title': 'About me',
+      'about-text': 'I am a Solution Architect who designs, reviews, and optimizes modern IT systems with a focus on performance and scalability. I specialize in digital transformation that adapts your systems to the challenges of a dynamically changing business world. I am happy to lead your team to success.',
+      'services-title': 'Services',
+      'services-list': [
+        'IT Consulting',
+        'Application Development',
+        'Cloud Application Development',
+        'SaaS Software Development',
+        'Software Testing',
+        'Custom Software Development',
+        'Information Management',
+        'Enterprise Content Management (ECM)',
+        'Information Security'
+      ],
+      'contact-title': 'Contact',
+      'label-name': 'Full name:',
+      'label-email': 'Email address:',
+      'label-message': 'Message:',
+      'submit-button': 'Send message'
+    },
+    pl: {
+      'nav-about': 'O mnie',
+      'nav-services': 'Usługi',
+      'nav-contact': 'Kontakt',
+      'hero-title': 'Projektuję przyszłość Twojego biznesu',
+      'hero-subtitle': 'Innowacyjne systemy IT, które rosną razem z Twoimi potrzebami.',
+      'cta-button': 'Umów konsultację',
+      'about-title': 'O mnie',
+      'about-text': 'Jestem Solution Architectem, który projektuje, przegląda i optymalizuje nowoczesne systemy informatyczne z naciskiem na wydajność i skalowalność. Specjalizuję się w cyfrowej transformacji, która dostosowuje Twoje systemy do wyzwań dynamicznie zmieniającego się świata biznesu. Z przyjemnością poprowadzę Twój zespół do sukcesu.',
+      'services-title': 'Usługi',
+      'services-list': [
+        'Konsulting IT',
+        'Rozwój aplikacji',
+        'Rozwój aplikacji w chmurze',
+        'Rozwój oprogramowania w technologii SaaS',
+        'Testowanie oprogramowania',
+        'Tworzenie oprogramowania niestandardowego',
+        'Zarządzanie informacją',
+        'Zarządzanie treścią przedsiębiorstwa (ECM)',
+        'Bezpieczeństwo informacji'
+      ],
+      'contact-title': 'Kontakt',
+      'label-name': 'Imię i nazwisko:',
+      'label-email': 'Adres e-mail:',
+      'label-message': 'Wiadomość:',
+      'submit-button': 'Wyślij wiadomość'
+    }
+  };
+
+  function setLanguage(lang) {
+    const t = translations[lang];
+    for (const key in t) {
+      if (key === 'services-list') {
+        const ul = document.getElementById('services-list');
+        ul.innerHTML = '';
+        t[key].forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          ul.appendChild(li);
+        });
+      } else {
+        const el = document.getElementById(key);
+        if (el) el.textContent = t[key];
+      }
+    }
+  }
+</script>
+
+</body>
+</html>
